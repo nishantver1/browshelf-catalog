@@ -1,0 +1,10 @@
+{
+  "name": "browshelf-catalog",
+  "private": true,
+  "scripts": {
+    "test": "node validate.mjs && node validate.test.mjs"
+  },
+  "devDependencies": {
+    "ajv": "6.15.0"
+  }
+}

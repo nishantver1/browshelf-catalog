@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BrowShelf official catalog, schema 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "author",
+    "description",
+    "version",
+    "updatedAt",
+    "games"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "const": "browshelf.official" },
+    "name": { "const": "BrowShelf Official" },
+    "author": { "const": "BrowShelf" },
+    "description": { "$ref": "#/definitions/description" },
+    "version": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^[0-9]+[.][0-9]+[.][0-9]+$"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "games": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 500,
+      "items": { "$ref": "#/definitions/game" }
+    }
+  },
+  "definitions": {
+    "description": { "type": "string", "minLength": 1, "maxLength": 1000 },
+    "game": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "url",
+        "description",
+        "category",
+        "tags",
+        "daily"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "url": {
+          "type": "string",
+          "maxLength": 2048,
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "description": { "$ref": "#/definitions/description" },
+        "category": {
+          "enum": [
+            "Sports",
+            "Gaming",
+            "Music",
+            "Movies",
+            "Geography",
+            "History",
+            "Trivia",
+            "Food",
+            "Word",
+            "Logic",
+            "Casual"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 40 }
+        },
+        "daily": { "type": "boolean" }
+      }
+    }
+  }
+}
