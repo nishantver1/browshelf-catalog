@@ -2,13 +2,17 @@
 
 A user-installed catalog of third-party browser games for BrowShelf. Version 1.0.0 has 56 distinct destinations in 11 categories. See [destination checks and exclusions](VERIFICATION.md) before treating any game as device-tested.
 
-The planned repository is `nishantver1/browshelf-catalog`. The raw address is reserved pending publication and independent verification.
+The published repository is [nishantver1/browshelf-catalog](https://github.com/nishantver1/browshelf-catalog). Its official raw address is below.
 
 ```text
 https://raw.githubusercontent.com/nishantver1/browshelf-catalog/main/catalog.json
 ```
 
-The release file is [catalog.json](catalog.json). Once hosted, paste its direct raw HTTPS address into **Browse → Sources → Preview catalog**. Review the address and metadata before confirming. Adding a source downloads metadata only. Pick games separately in **Catalogs** to save them. Refreshes are manual. A failed refresh keeps the last valid snapshot.
+The release file is [catalog.json](catalog.json). In BrowShelf, choose **Browse → Sources → Preview official catalog** or paste the raw URL and choose **Preview catalog**. Review the address and metadata before confirming. Adding a source downloads metadata only. Pick games separately in **Catalogs** to save them. Refreshes are manual. A failed refresh keeps the last valid snapshot.
+
+## Community
+
+[Suggest a game or report an issue](https://github.com/nishantver1/browshelf-catalog/issues/new/choose). BrowShelf also prepares editable GitHub drafts under Settings → Community and in game details. Review before sharing. Never include private data. See [contribution guidelines](CONTRIBUTING.md), [game verification](GAME_VERIFICATION.md) and [maintenance and releases](MAINTENANCE.md).
 
 ## Local checks
 
