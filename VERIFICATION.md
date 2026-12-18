@@ -1,4 +1,36 @@
-# Destination review · 2026-12-17
+# Anime review · 2026-12-18
+
+Version 1.1.0 contains 71 games in 12 categories. 59 have daily puzzles, including 24 with replay. Another 12 are replay-only. Replay means additional playable rounds, including archives. Only explicit unlimited modes carry that tag.
+
+Reviewed 21 candidates using first-party web pages and indexed content. These are the game operators' destinations, including fan games. No franchise endorsement is implied. Retrieval may be cached. No interactive rounds, audio playback, account flows or Android WebView sessions were tested. Check portrait controls and audio on device before promotion.
+
+| Destination and source | Category | Mode | Evidence |
+| --- | --- | --- | --- |
+| [Animedle](https://animedle.org/) | Anime | Daily | Creator notes and daily trait rules. |
+| [AniGuess](https://aniguess.moe/) | Anime | Daily + replay | Search, skip, round stats and infinity to daily toggle. |
+| [Anirift](https://anirift.net/) | Anime | Daily + replay | JavaScript shell describes daily and endless play. Discord optional. |
+| [Guess the Anime](https://guesstheani.me/) | Anime | Daily + replay | FAQ confirms midnight UTC reset and playable archive, not random unlimited rounds. |
+| [Narutodle](https://narutodle.net/) | Anime | Daily | Shell. Indexed menu and [creator announcement](https://www.reddit.com/r/Naruto/comments/1cmr1ze/i_made_narutodlenet_daily_guess_characters_with_a/) confirm daily game. |
+| [Onepiecedle](https://onepiecedle.net/) | Anime | Daily | Shell. Indexed menu and [Classic](https://onepiecedle.net/classic) identify today's target. |
+| [Dragonballdle](https://www.dragonballdle.app/) | Anime | Daily | Rules specify a 24-hour cycle and partial matches. |
+| [Bleachdle](https://bleachdle.org/) | Anime | Daily + replay | Daily rules and [Unlimited](https://bleachdle.org/unlimited) navigation. |
+| [Jujutsudle](https://jujutsudle.com/) | Anime | Daily | Daily rules and same-site game frame. Frame returned a shell. |
+| [Pokédle](https://www.pokedle.net/) | Anime | Daily | Shell. Indexed daily menu and [Classic](https://pokedle.net/classic) instructions. |
+| [First Notes](https://anicodle.com/first-notes/) | Anime | Daily | Loading screen and shared daily five-guess rules. |
+| [Endless Notes](https://anicodle.com/endless-notes/) | Anime | Replay | Separate unlimited game linked by First Notes. Loading screen and rules. |
+| [AniQuiz Ending](https://aniquiz.app/modes/ed) | Anime | Replay | Phone play, endless streaks and multiplayer rooms documented. |
+| [Songless Anime](https://www.songless.online/unlimited/anime/) | Anime | Replay | FAQ confirms mobile support and unlimited rounds without registration. |
+| [Anime Music Quiz](https://animemusicquiz.com/) | Anime | Replay | Login and registration controls. [Publisher overview](https://animemusicquiz.com/?tierRedirect=true) describes repeatable quizzes. |
+
+## Deferred or excluded from this review
+
+- Anime Heardle — [answer coverage](https://gamerjournalist.com/anime-heardle-answers/) did not establish a current first-party playable endpoint.
+- [AniMusic](https://aniarcade.com/ani-music) — the retrieved page focused on rankings. Quiz access was unclear.
+- [Redacted](https://anicodle.com/redacted/) and [Melomatch endings](https://melomatch.app/en/themes/anime-endings) — could not retrieve the game pages directly.
+- [Anime Themes Quiz](https://quiz.moe/) — adult-content option visible. Default filtering unverified.
+- [JJKdle](https://jjkdle.net/about) — reviewed project overview only. Direct play and replay limits unconfirmed.
+
+## Original 1.0.0 inventory · 2026-12-17
 
 All 56 links below were checked against web page or index evidence. Page means game-specific content or controls were readable. Shell means a title, loading state or JavaScript requirement was available, with mechanics corroborated by the publisher, existing curated metadata or indexed game descriptions. Some pages also require JavaScript after showing controls. These are web retrieval observations, potentially cached. They do not establish a current HTTP 200 from every region, a completed round or Android compatibility.
 

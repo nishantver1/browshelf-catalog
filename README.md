@@ -1,6 +1,6 @@
 # BrowShelf Official
 
-A user-installed catalog of third-party browser games for BrowShelf. Version 1.0.0 has 56 distinct destinations in 11 categories. See [destination checks and exclusions](VERIFICATION.md) before treating any game as device-tested.
+A user-installed catalog of third-party browser games for BrowShelf. Version 1.1.0 has 71 distinct destinations in 12 categories. See [destination checks and exclusions](VERIFICATION.md) before treating any game as device-tested.
 
 The published repository is [nishantver1/browshelf-catalog](https://github.com/nishantver1/browshelf-catalog). Its official raw address is below.
 

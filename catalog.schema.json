@@ -62,6 +62,7 @@
         "description": { "$ref": "#/definitions/description" },
         "category": {
           "enum": [
+            "Anime",
             "Sports",
             "Gaming",
             "Music",

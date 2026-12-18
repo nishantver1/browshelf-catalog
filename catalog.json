@@ -4,8 +4,8 @@
   "name": "BrowShelf Official",
   "description": "Daily challenges and replayable browser games selected for BrowShelf. Check each destination before saving.",
   "author": "BrowShelf",
-  "version": "1.0.0",
-  "updatedAt": "2026-12-17T00:00:00Z",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-18T09:48:55Z",
   "games": [
     {
       "id": "2048",
@@ -517,6 +517,141 @@
       "description": "Swap letters to solve a set of crossing words in a limited number of moves.",
       "tags": ["letters", "swaps", "daily"],
       "daily": true
+    },
+    {
+      "id": "animedle",
+      "title": "Animedle",
+      "url": "https://animedle.org/",
+      "description": "Compare traits across manga series to narrow down the mystery character.",
+      "category": "Anime",
+      "tags": ["characters", "manga", "daily"],
+      "daily": true
+    },
+    {
+      "id": "aniguess",
+      "title": "AniGuess",
+      "url": "https://aniguess.moe/",
+      "description": "Identify the anime in six guesses. Switch between daily and endless rounds.",
+      "category": "Anime",
+      "tags": ["images", "unlimited", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "anirift",
+      "title": "Anirift",
+      "url": "https://anirift.net/",
+      "description": "Solve character and screenshot puzzles or try an endless Hardcore run.",
+      "category": "Anime",
+      "tags": ["characters", "screenshots", "unlimited", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "guess-the-anime",
+      "title": "Guess the Anime",
+      "url": "https://guesstheani.me/",
+      "description": "Name a series or film in five tries as new frames appear. Explore previous days in the archive.",
+      "category": "Anime",
+      "tags": ["screenshots", "archive", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "narutodle",
+      "title": "Narutodle",
+      "url": "https://narutodle.net/",
+      "description": "Recognize a Naruto character from an eye, a quote or a jutsu animation.",
+      "category": "Anime",
+      "tags": ["Naruto", "characters", "jutsu", "daily"],
+      "daily": true
+    },
+    {
+      "id": "onepiecedle",
+      "title": "Onepiecedle",
+      "url": "https://onepiecedle.net/",
+      "description": "Identify a One Piece character from a wanted poster, laugh or Devil Fruit clue.",
+      "category": "Anime",
+      "tags": ["One Piece", "characters", "daily"],
+      "daily": true
+    },
+    {
+      "id": "dragonballdle",
+      "title": "Dragonballdle",
+      "url": "https://www.dragonballdle.app/",
+      "description": "Compare species and origins to find the Dragon Ball character of the day.",
+      "category": "Anime",
+      "tags": ["Dragon Ball", "characters", "daily"],
+      "daily": true
+    },
+    {
+      "id": "bleachdle",
+      "title": "Bleachdle",
+      "url": "https://bleachdle.org/",
+      "description": "Use character clues to solve the daily Bleach puzzle or switch to unlimited play.",
+      "category": "Anime",
+      "tags": ["Bleach", "characters", "unlimited", "daily", "free play"],
+      "daily": true
+    },
+    {
+      "id": "jujutsudle",
+      "title": "Jujutsudle",
+      "url": "https://jujutsudle.com/",
+      "description": "Guess the Jujutsu Kaisen character by comparing the traits of each candidate.",
+      "category": "Anime",
+      "tags": ["Jujutsu Kaisen", "characters", "jjk", "daily"],
+      "daily": true
+    },
+    {
+      "id": "pokedle",
+      "title": "Pokédle",
+      "url": "https://www.pokedle.net/",
+      "description": "Identify a Pokémon from its silhouette, a blurry card or a Pokédex clue.",
+      "category": "Anime",
+      "tags": ["Pokémon", "pokemon", "pokedle", "daily"],
+      "daily": true
+    },
+    {
+      "id": "first-notes",
+      "title": "First Notes",
+      "url": "https://anicodle.com/first-notes/",
+      "description": "Name the anime from its opening. Each miss gives you more music to work with.",
+      "category": "Anime",
+      "tags": ["opening", "music", "AniCodle", "daily"],
+      "daily": true
+    },
+    {
+      "id": "endless-notes",
+      "title": "Endless Notes",
+      "url": "https://anicodle.com/endless-notes/",
+      "description": "Practice recognizing opening songs with unlimited rounds of audio clues.",
+      "category": "Anime",
+      "tags": ["opening", "music", "AniCodle", "unlimited", "free play"],
+      "daily": false
+    },
+    {
+      "id": "aniquiz-ending",
+      "title": "AniQuiz Ending",
+      "url": "https://aniquiz.app/modes/ed",
+      "description": "Match ending themes to shows in a timed set of fifteen or keep going until a miss.",
+      "category": "Anime",
+      "tags": ["ending", "music", "unlimited", "free play"],
+      "daily": false
+    },
+    {
+      "id": "songless-anime",
+      "title": "Songless Anime",
+      "url": "https://www.songless.online/unlimited/anime/",
+      "description": "Listen to short anime music clips and request longer hints before guessing.",
+      "category": "Anime",
+      "tags": ["songs", "music", "unlimited", "free play"],
+      "daily": false
+    },
+    {
+      "id": "anime-music-quiz",
+      "title": "Anime Music Quiz",
+      "url": "https://animemusicquiz.com/",
+      "description": "Identify shows by ear in customizable music quizzes. Expect an account prompt.",
+      "category": "Anime",
+      "tags": ["music", "amq", "multiplayer", "free play"],
+      "daily": false
     }
   ]
 }
